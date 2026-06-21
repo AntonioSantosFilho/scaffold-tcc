@@ -1,0 +1,113 @@
+{
+  "modulo": "Magnetismo",
+  "questoes": [
+    {
+      "id": "mag_q_001",
+      "tipo": "multipla_escolha",
+      "enunciado": "Se quebrarmos um ímã permanente em forma de barra exatamente ao meio, o que acontecerá com os pedaços resultantes?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O polo norte ficará isolado em uma metade e o polo sul na outra."
+        },
+        {
+          "letra": "B",
+          "texto": "Obteremos dois novos ímãs, cada um contendo um polo norte e um polo sul."
+        },
+        {
+          "letra": "C",
+          "texto": "Os pedaços perderão suas propriedades magnéticas, tornando-se materiais não-magnéticos."
+        },
+        {
+          "letra": "D",
+          "texto": "Ambos os pedaços se tornarão ímãs monopolos, repelindo-se mutuamente."
+        }
+      ],
+      "resposta_correta": "B",
+      "explicacao": "Segundo a propriedade da inseparabilidade dos polos (Teoria de Weber), ao dividir um ímã, não é possível isolar um polo. Os novos pedaços também se comportarão como ímãs completos, cada um com seu próprio polo Norte e polo Sul, pois o magnetismo tem origem na orientação dos ímãs elementares (nível atômico).",
+      "dificuldade": "facil",
+      "fonte": "UFRGS, Cap. 1, Seção 2.4 / CEFET/SC, Parte I, Seção 2.1"
+    },
+    {
+      "id": "mag_q_002",
+      "tipo": "multipla_escolha",
+      "enunciado": "Como se comportam os materiais classificados como diamagnéticos (como o cobre, a prata ou o bismuto) quando colocados próximos a um campo magnético indutor?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Seus ímãs elementares se alinham no mesmo sentido do campo, sendo fortemente atraídos."
+        },
+        {
+          "letra": "B",
+          "texto": "Seus ímãs elementares se alinham no sentido do campo externo, gerando uma atração fraca."
+        },
+        {
+          "letra": "C",
+          "texto": "Seus ímãs elementares sofrem pouca influência e se alinham em sentido contrário ao campo, gerando fraca repulsão."
+        },
+        {
+          "letra": "D",
+          "texto": "Seus ímãs elementares não sofrem nenhuma influência, mantendo o material magneticamente neutro."
+        }
+      ],
+      "resposta_correta": "C",
+      "explicacao": "Nos materiais diamagnéticos, a suscetibilidade magnética é negativa. Quando submetidos a um campo externo, surge no material uma fraca magnetização oposta ao campo indutor, provocando uma pequena força de repulsão entre o material e o ímã.",
+      "dificuldade": "medio",
+      "fonte": "UFRGS, Cap. 5, Seção 2.3 / CEFET/SC, Parte I, Seção 5.3"
+    },
+    {
+      "id": "mag_q_003",
+      "tipo": "calculo",
+      "enunciado": "Um condutor longo e retilíneo é percorrido por uma corrente elétrica constante de 3 A. Determine o valor aproximado da intensidade do campo magnético indutor (H) a uma distância de 50 cm do centro deste condutor. (Adote π = 3,14)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,48 Ae/m"
+        },
+        {
+          "letra": "B",
+          "texto": "0,96 Ae/m"
+        },
+        {
+          "letra": "C",
+          "texto": "1,91 Ae/m"
+        },
+        {
+          "letra": "D",
+          "texto": "3,14 Ae/m"
+        }
+      ],
+      "resposta_correta": "B",
+      "explicacao": "A fórmula para o campo magnético indutor (H) gerado por um fio retilíneo longo é H = I / (2·π·r). A distância 'r' deve estar convertida para metros (50 cm = 0,5 m) e a corrente é I = 3 A. Substituindo os valores: H = 3 / (2 · 3,14 · 0,5) => H = 3 / 3,14 ≈ 0,955 Ae/m, o que nos dá aproximadamente 0,96 Ae/m.",
+      "dificuldade": "medio",
+      "fonte": "CEFET/SC, Parte II, Problemas Propostos (P13)"
+    },
+    {
+      "id": "mag_q_004",
+      "tipo": "calculo",
+      "enunciado": "Um condutor retilíneo de 40 cm de comprimento está completamente imerso em um campo magnético uniforme de 1,5 T. Se o condutor é percorrido por uma corrente elétrica de 2 A e as linhas do campo formam um ângulo de 30° com a direção do condutor, qual é a intensidade da força magnética que atua sobre ele? (Considere sen(30°) = 0,5)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,6 N"
+        },
+        {
+          "letra": "B",
+          "texto": "1,2 N"
+        },
+        {
+          "letra": "C",
+          "texto": "2,4 N"
+        },
+        {
+          "letra": "D",
+          "texto": "60,0 N"
+        }
+      ],
+      "resposta_correta": "A",
+      "explicacao": "A intensidade da força magnética sobre um condutor retilíneo é calculada por F = B·I·L·sen(θ). É imprescindível converter o comprimento para o Sistema Internacional, logo L = 40 cm = 0,4 m. Substituindo os dados: F = 1,5 · 2 · 0,4 · 0,5. Realizando a multiplicação: F = 3 · 0,2 = 0,6 N. A alternativa B representa o erro comum de esquecer a multiplicação pelo seno do ângulo, e a D o erro de não converter centímetros para metros.",
+      "dificuldade": "dificil",
+      "fonte": "CEFET/SC, Parte II, Seção 5.1 e adaptação dos Problemas Propostos"
+    }
+  ]
+}

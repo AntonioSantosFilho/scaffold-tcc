@@ -1,0 +1,80 @@
+{
+  "modulo": "Magnetismo",
+  "pares": [
+    {
+      "id": "mag_par_001",
+      "tipo_par": "termo_simbolo",
+      "carta_a": {
+        "tipo_conteudo": "texto",
+        "conteudo": "Densidade de campo magnético"
+      },
+      "carta_b": {
+        "tipo_conteudo": "texto",
+        "conteudo": "B"
+      },
+      "explicacao_pos_acerto": "A letra B é o símbolo utilizado para representar a densidade de campo magnético (ou indução magnética), cuja unidade no Sistema Internacional é o Tesla (T).",
+      "dificuldade": "facil",
+      "fonte": "CEFET/SC, Parte I, Seção 3 / UFRGS, Cap. 1, Seção 3"
+    },
+    {
+      "id": "mag_par_001",
+      "tipo_par": "termo_simbolo",
+      "carta_a": {
+        "tipo_conteudo": "texto",
+        "conteudo": "Densidade de campo magnético"
+      },
+      "carta_b": {
+        "tipo_conteudo": "texto",
+        "conteudo": "B"
+      },
+      "explicacao_pos_acerto": "A letra B é o símbolo utilizado para representar a densidade de campo magnético (ou indução magnética), cuja unidade no Sistema Internacional é o Tesla (T).",
+      "dificuldade": "facil",
+      "fonte": "CEFET/SC, Parte I, Seção 3 / UFRGS, Cap. 1, Seção 3"
+    },
+    {
+      "id": "mag_par_002",
+      "tipo_par": "conceito_definicao",
+      "carta_a": {
+        "tipo_conteudo": "texto",
+        "conteudo": "Inseparabilidade dos polos"
+      },
+      "carta_b": {
+        "tipo_conteudo": "texto",
+        "conteudo": "Propriedade que indica a impossibilidade de isolar um polo magnético único ao dividir um ímã."
+      },
+      "explicacao_pos_acerto": "Na natureza, não foram encontrados monopolos magnéticos. Ao quebrar um ímã ao meio, cada metade se reorganiza e forma um novo ímã completo, contendo obrigatoriamente um polo Norte e um polo Sul.",
+      "dificuldade": "facil",
+      "fonte": "UFRGS, Cap. 1, Seção 2.4 / CEFET/SC, Parte I, Seção 2.1"
+    },
+    {
+      "id": "mag_par_003",
+      "tipo_par": "fenomeno_aplicacao",
+      "carta_a": {
+        "tipo_conteudo": "texto",
+        "conteudo": "Histerese magnética"
+      },
+      "carta_b": {
+        "tipo_conteudo": "texto",
+        "conteudo": "Armazenamento de informações em discos rígidos (HD) e fitas magnéticas."
+      },
+      "explicacao_pos_acerto": "A histerese é o fenômeno no qual um material ferromagnético permanece magnetizado mesmo após a retirada do campo magnético externo que o imantou. Essa magnetização residual é o que permite gravar dados (bits) de forma duradoura na memória dos computadores.",
+      "dificuldade": "medio",
+      "fonte": "UFRGS, Cap. 5, Seção 2.2 / CEFET/SC, Parte II, Seção 14"
+    },
+    {
+      "id": "mag_par_004",
+      "tipo_par": "conceito_formula",
+      "carta_a": {
+        "tipo_conteudo": "texto",
+        "conteudo": "Força magnética sobre uma carga elétrica em movimento"
+      },
+      "carta_b": {
+        "tipo_conteudo": "formula",
+        "conteudo": "F = q·v·B·sen(θ)"
+      },
+      "explicacao_pos_acerto": "A intensidade da força magnética sobre uma partícula carregada depende do valor da sua carga elétrica (q), de sua velocidade (v), da densidade do campo magnético (B) e do seno do ângulo (θ) formado entre a direção do movimento e as linhas de campo.",
+      "dificuldade": "dificil",
+      "fonte": "CEFET/SC, Parte II, Seção 5.1 / UFRGS, Cap. 3"
+    }
+  ]
+}
